@@ -1,6 +1,6 @@
 cask "duoupdater" do
-  version "0.5.28"
-  sha256 "30ec4b8c1bea6323920c4906331ae1b93e0eaf363bc204646f31f51e97edfff5"
+  version "0.5.29"
+  sha256 "51c3c740c736806dc2e03ec8f51329c60098ae6d98d92b49a000d773c18c120a"
 
   url "https://github.com/jizhi0v0/duo-updater/releases/download/v#{version}/DuoUpdater-#{version}-macos.zip"
   name "DuoUpdater"
